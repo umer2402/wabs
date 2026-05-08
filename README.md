@@ -90,6 +90,10 @@ php artisan storage:link
 php artisan serve
 ```
 
+### Production Deployment Notes
+
+Server-specific secrets in `.env` are intentionally not tracked by Git. For a production-safe checklist covering `APP_URL`, `APP_KEY`, `APP_ENV`, `APP_DEBUG`, database credentials, and post-deploy Artisan commands, see [docs/PRODUCTION_DEPLOYMENT.md](/D:/Business/Whatsapp%20Business%20Seller/docs/PRODUCTION_DEPLOYMENT.md).
+
 ### Windows Copy Command
 
 ```powershell

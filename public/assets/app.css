@@ -1,0 +1,160 @@
+body {
+    background: #f4f7fb;
+    color: #1f2937;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+.sidebar {
+    width: 280px;
+    min-height: 100vh;
+    background: linear-gradient(180deg, #0b5f60 0%, #083c3d 100%);
+    color: #fff;
+    position: fixed;
+    inset: 0 auto 0 0;
+    z-index: 1040;
+    transition: transform 0.25s ease;
+    box-shadow: 0 10px 30px rgba(8, 60, 61, 0.22);
+}
+
+.sidebar .brand {
+    padding: 1.5rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.sidebar .nav-link {
+    color: rgba(255, 255, 255, 0.85);
+    border-radius: 12px;
+    margin-bottom: 0.35rem;
+    padding: 0.7rem 0.9rem;
+}
+
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+    background: rgba(255, 255, 255, 0.12);
+    color: #fff;
+}
+
+.sidebar .nav-link i {
+    width: 20px;
+}
+
+.app-main {
+    margin-left: 280px;
+    min-height: 100vh;
+}
+
+.topbar {
+    background: #fff;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.content-shell {
+    padding: 1.5rem;
+}
+
+.metric-card {
+    border: 0;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);
+}
+
+.metric-card .icon-wrap {
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-soft {
+    border: 0;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);
+}
+
+.table thead th {
+    white-space: nowrap;
+}
+
+.badge-soft-primary {
+    background: rgba(0, 130, 131, 0.12);
+    color: #008283;
+}
+
+.badge-soft-warning {
+    background: rgba(255, 193, 7, 0.18);
+    color: #8a6500;
+}
+
+.badge-soft-success {
+    background: rgba(25, 135, 84, 0.12);
+    color: #198754;
+}
+
+.badge-soft-danger {
+    background: rgba(220, 53, 69, 0.12);
+    color: #dc3545;
+}
+
+.page-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.empty-state {
+    padding: 2rem;
+    text-align: center;
+    color: #6b7280;
+}
+
+.auth-shell {
+    min-height: 100vh;
+    background: radial-gradient(circle at top left, #d4f2f2, transparent 32%),
+        linear-gradient(135deg, #eef8f8 0%, #f9fbfc 100%);
+}
+
+.auth-card {
+    border: 0;
+    border-radius: 24px;
+    box-shadow: 0 20px 40px rgba(15, 23, 42, 0.1);
+}
+
+.chart-shell {
+    min-height: 320px;
+}
+
+.order-item-row .form-control,
+.order-item-row .form-select {
+    min-width: 120px;
+}
+
+.sidebar-backdrop {
+    display: none;
+}
+
+@media (max-width: 991.98px) {
+    .sidebar {
+        transform: translateX(-100%);
+    }
+
+    .sidebar.show {
+        transform: translateX(0);
+    }
+
+    .sidebar-backdrop.show {
+        display: block;
+        position: fixed;
+        inset: 0;
+        background: rgba(17, 24, 39, 0.45);
+        z-index: 1030;
+    }
+
+    .app-main {
+        margin-left: 0;
+    }
+}

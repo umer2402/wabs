@@ -139,6 +139,21 @@ Then run:
 php artisan migrate --seed
 ```
 
+### SQL Import Option
+
+If you prefer phpMyAdmin or direct SQL import, use:
+
+- [database.sql](/D:/Business/Whatsapp%20Business%20Seller/database/database.sql)
+
+After importing `database/database.sql`, run:
+
+```bash
+php artisan db:seed
+php artisan storage:link
+```
+
+Do not run `php artisan migrate --seed` immediately after importing `database.sql`, because the schema is already created by the SQL file.
+
 ## What Gets Seeded
 
 - 3 plans: `Basic`, `Standard`, `Premium`
